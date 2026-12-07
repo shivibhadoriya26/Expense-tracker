@@ -1,64 +1,93 @@
-<<<<<<< HEAD
-# 💰 Expense Tracker
+#  Expense Tracker
 
-A web-based expense tracking app that helps students and individuals record daily expenses, categorize spending, monitor monthly budgets, and visualize spending patterns.
+A web-based expense tracking application that helps students and individuals record daily expenses, categorize spending, monitor monthly budgets, and visualize spending patterns.
 
-Built entirely in **Python** (no HTML, CSS or JavaScript written by hand).
+Built entirely using **Python**, without writing HTML, CSS, or JavaScript manually.
 
-## Problem Statement
+## 🎯 Problem Statement
+
 Many students and individuals find it difficult to track their daily expenses and manage their monthly budgets. This project provides a simple web application to record expenses, categorize spending, monitor monthly budgets, and visualize spending patterns to improve financial management.
 
-## Features
-- Add expenses with date, category, amount and description
-- Search, filter, delete and export expenses (CSV)
-- Set a monthly budget, with progress bar and over-budget alerts
-- Dashboard with total spent, remaining budget and category breakdown
-- Charts: category pie chart, daily spending bar chart, monthly trend line
+##  Features
 
-## Tech Stack
-| Purpose | Tool |
+- Add expenses with date, category, amount, and description.
+- Search, filter, delete, and export expenses (CSV).
+- Set monthly budgets with progress bars and over-budget alerts.
+- Dashboard displaying total spent, remaining budget, and category breakdown.
+- Visualize spending through:
+  - Category pie chart
+  - Daily spending bar chart
+  - Monthly spending trend line
+
+## 🛠️ Tech Stack
+
+| Purpose | Technology |
 |---|---|
-| Language | Python 3.9+ |
-| Database | SQLite (`sqlite3`) |
-| Data analysis | pandas |
-| Visualization | matplotlib |
-| Web interface | Streamlit (pure Python UI) |
+| Programming Language | Python 3.9+ |
+| Database | SQLite |
+| Data Analysis | Pandas |
+| Data Visualization | Matplotlib |
+| Web Framework | Streamlit |
 
-## Project Structure
-```
-expense-tracker/
-├── app.py            # Streamlit web interface
-├── database.py       # SQLite operations (CRUD, budgets)
-├── analytics.py      # pandas analysis + matplotlib charts
+## 📁 Project Structure
+
+```text
+Expense-tracker/
+│
+├── app.py
+├── database.py
+├── analytics.py
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
-## Installation & Run
+## ⚙️ Installation & Setup
+
+**1. Clone the repository**
+
 ```bash
-git clone https://github.com/<your-username>/expense-tracker.git
-cd expense-tracker
+git clone https://github.com/shivibhadouriya26/Expense-tracker.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd Expense-tracker
+```
+
+**3. Create a virtual environment**
+
+```bash
 python -m venv venv
-venv\Scripts\activate        # Windows
-# source venv/bin/activate   # macOS / Linux
+```
+
+**4. Activate the virtual environment (Windows)**
+
+```bash
+venv\Scripts\activate
+```
+
+**5. Install dependencies**
+
+```bash
 pip install -r requirements.txt
+```
+
+**6. Run the application**
+
+```bash
 streamlit run app.py
 ```
-The app opens at http://localhost:8501. The SQLite database (`expenses.db`) is created automatically on first run.
 
-## Database Schema
-**expenses**: `id`, `date`, `category`, `amount`, `description`
-**budgets**: `month` (YYYY-MM, primary key), `amount`
+##  Future Improvements
 
-## Future Improvements
-- User login and multiple accounts
-- Recurring expenses
-- Export reports to PDF/Excel
-- Custom categories
+- User authentication
+- Improved dashboard and analytics
+- Additional expense reports
 
-## License
-MIT
-=======
-# Expense-tracker
-A Python-based expense tracking application built using Streamlit, SQLite, Pandas and Matplotlib.
->>>>>>> 4b42e9ce91c83a1bfb88fbcb68e6637e63a34419
+
+
+
+
+
