@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 💰 Expense Tracker
 
 A web-based expense tracking app that helps students and individuals record daily expenses, categorize spending, monitor monthly budgets, and visualize spending patterns.
@@ -57,3 +58,7 @@ The app opens at http://localhost:8501. The SQLite database (`expenses.db`) is c
 
 ## License
 MIT
+=======
+# Expense-tracker
+A Python-based expense tracking application built using Streamlit, SQLite, Pandas and Matplotlib.
+>>>>>>> 4b42e9ce91c83a1bfb88fbcb68e6637e63a34419
