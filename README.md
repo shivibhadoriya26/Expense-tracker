@@ -2,7 +2,7 @@
 
 A web-based expense tracking application that helps students and individuals record daily expenses, categorize spending, monitor monthly budgets, and visualize spending patterns.
 
-Built entirely using **Python**, without writing HTML, CSS, or JavaScript manually.
+Built entirely using **Python**.
 
 ## 🎯 Problem Statement
 
